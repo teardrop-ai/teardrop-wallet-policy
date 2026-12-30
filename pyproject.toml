@@ -2,8 +2,15 @@
 name = "teardrop-wallet-policy"
 version = "0.1.0"
 description = "Storage-agnostic policy engine for non-custodial agent payments."
+readme = "README.md"
 requires-python = ">=3.12"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Teardrop AI" }]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+]
 dependencies = [
     "eth-account>=0.14,<1",
     "eth-utils>=6,<7",
@@ -15,6 +22,10 @@ dev = [
     "pytest-asyncio>=0.24",
     "ruff>=0.16.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/teardrop-ai/teardrop-wallet-policy"
+Repository = "https://github.com/teardrop-ai/teardrop-wallet-policy"
 
 [build-system]
 requires = ["setuptools>=68"]
